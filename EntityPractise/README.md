@@ -180,23 +180,6 @@ Write SQL queries to:
 
 ---
 
-# 🚀 Future Improvements
-
-- Repository Layer
-- Service Layer
-- REST APIs
-- Validation
-- Exception Handling
-- DTOs
-- Pagination
-- Sorting
-- Relationships
-    - One-to-One
-    - One-to-Many
-    - Many-to-One
-    - Many-to-Many
-
----
 
 # 📌 Project Status
 
